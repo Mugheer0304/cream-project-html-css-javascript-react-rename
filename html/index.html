@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crème & Co. — Small-batch cream desserts</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" id="nav">
+      <a href="#top" class="logo"><span class="logo-dot"></span> Crème & Co.</a>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Our story</a></li>
+        <li><a href="#order">Order</a></li>
+      </ul>
+      <button class="nav-cta">Order ahead</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="drip-row" aria-hidden="true">
+        <span class="drip"></span><span class="drip"></span><span class="drip"></span>
+        <span class="drip"></span><span class="drip"></span><span class="drip"></span>
+        <span class="drip"></span><span class="drip"></span><span class="drip"></span>
+        <span class="drip"></span><span class="drip"></span><span class="drip"></span>
+      </div>
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">Small batch · made daily</span>
+          <h1>Cream, churned <em>slow</em>, served <em>cold</em>.</h1>
+          <p class="lead">
+            Custards, soft-serve, and panna cotta made fresh every morning from
+            grass-fed cream — no stabilizers, no shortcuts.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">See the menu</a>
+            <a href="#story" class="btn btn-outline">Our story</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">🍦</div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Today's flavors</span>
+          <h2>Made this morning, gone by evening</h2>
+        </div>
+        <div class="menu-grid">
+          <div class="flavor-card">
+            <span class="flavor-emoji">🍯</span>
+            <h3>Salted Caramel Custard</h3>
+            <p>Slow-cooked caramel folded into vanilla-bean custard.</p>
+            <span class="flavor-price">$6.50</span>
+            <button>Add to order</button>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-emoji">🍓</span>
+            <h3>Strawberry Panna Cotta</h3>
+            <p>Set cream with a roasted strawberry ribbon.</p>
+            <span class="flavor-price">$5.75</span>
+            <button>Add to order</button>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-emoji">🍫</span>
+            <h3>Dark Chocolate Soft-Serve</h3>
+            <p>70% cocoa, churned to order, never pre-frozen.</p>
+            <span class="flavor-price">$5.25</span>
+            <button>Add to order</button>
+          </div>
+          <div class="flavor-card">
+            <span class="flavor-emoji">🌿</span>
+            <h3>Pistachio & Honey</h3>
+            <p>Toasted pistachio cream with a wild honey drizzle.</p>
+            <span class="flavor-price">$6.95</span>
+            <button>Add to order</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="container story-inner">
+        <div class="story-art" aria-hidden="true">🥛</div>
+        <div>
+          <span class="eyebrow">Since 2018</span>
+          <h2>We only do one thing — cream, done properly</h2>
+          <p>
+            Crème & Co. started as a single market stall with one cooler and
+            three flavors. We still churn in small batches, still source cream
+            from the same family dairy an hour outside the city, and still
+            taste every batch before it goes out the door.
+          </p>
+          <div class="stat-row">
+            <div><span class="stat-num">6</span><span class="stat-label">years churning</span></div>
+            <div><span class="stat-num">12</span><span class="stat-label">flavors in rotation</span></div>
+            <div><span class="stat-num">0</span><span class="stat-label">stabilizers used</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="order">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Order ahead</span>
+          <h2>Skip the line, pick a time</h2>
+        </div>
+        <form class="order-form" id="orderForm">
+          <div class="form-row">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-row">
+            <label for="flavor">Flavor</label>
+            <select id="flavor" name="flavor">
+              <option>Salted Caramel Custard</option>
+              <option>Strawberry Panna Cotta</option>
+              <option>Dark Chocolate Soft-Serve</option>
+              <option>Pistachio & Honey</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" placeholder="Any allergies or special requests?"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Place order</button>
+          <p class="form-success" id="orderSuccess">Order received! We'll have it ready in 15 minutes.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Crème & Co.</h3>
+        <p>Small-batch cream desserts, made fresh daily near you.</p>
+      </div>
+      <div class="footer-col">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our story</a>
+        <a href="#order">Order ahead</a>
+      </div>
+      <div class="footer-col">
+        <a href="mailto:hello@creme.co">hello@creme.co</a>
+        <a href="tel:+15550100000">+1 (555) 010-0000</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      © 2026 Crème & Co. Demo site — not a real shop.
+    </div>
+  </footer>
+
+  <script src="../javascript/main.js"></script>
+</body>
+</html>
